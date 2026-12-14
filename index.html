@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Finity AI — личный ИИ-ассистент для ПК и телефона</title>
+<meta name="description" content="Finity AI: быстрый личный ассистент с голосом, фото-задачами, планами и аватаром. Начни бесплатно или подключи подписку через Telegram.">
+<meta name="theme-color" content="#0B0D12">
+<style>
+:root{--bg:#0B0D12;--bg2:#12151C;--line:rgba(255,255,255,.08);--tx:#F2F4F8;--mut:#9AA2B1;--ac:#8DB4FF;--ac2:#B7A1FF;--ok:#6FD3B0}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--tx);font:16px/1.6 "Segoe UI Variable Text","Segoe UI",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+nav{position:sticky;top:0;z-index:5;backdrop-filter:blur(14px);background:rgba(11,13,18,.72);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{font-weight:700;letter-spacing:.02em;display:flex;align-items:center;gap:10px}
+.logo i{width:22px;height:22px;border-radius:7px;background:conic-gradient(from 210deg,var(--ac),var(--ac2),var(--ok),var(--ac))}
+nav .links{display:flex;gap:26px;color:var(--mut);font-size:14px}
+nav .links a:hover{color:var(--tx)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:12px;font-weight:600;font-size:15px;border:1px solid var(--line);transition:.2s}
+.btn.main{background:var(--ac);color:#0B0D12;border-color:transparent}
+.btn.main:hover{background:#fff;transform:translateY(-1px)}
+.btn.ghost:hover{border-color:rgba(255,255,255,.25)}
+.hero{padding:92px 0 70px;text-align:center;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;left:50%;top:-180px;width:760px;height:560px;transform:translateX(-50%);background:radial-gradient(closest-side,rgba(141,180,255,.22),rgba(183,161,255,.10) 55%,transparent);pointer-events:none}
+.tag{display:inline-block;border:1px solid var(--line);border-radius:99px;padding:5px 14px;color:var(--mut);font-size:13px;margin-bottom:22px}
+h1{font-size:clamp(36px,6vw,64px);line-height:1.08;font-weight:600;letter-spacing:-.02em;position:relative}
+h1 em{font-style:normal;background:linear-gradient(90deg,var(--ac),var(--ac2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{max-width:620px;margin:22px auto 34px;color:var(--mut);font-size:18px;position:relative}
+.cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;position:relative}
+.stats{display:flex;justify-content:center;gap:44px;flex-wrap:wrap;margin-top:54px;position:relative}
+.stats b{display:block;font-size:30px;font-weight:300}
+.stats span{color:var(--mut);font-size:13px}
+section{padding:70px 0}
+h2{font-size:clamp(26px,4vw,38px);font-weight:600;letter-spacing:-.01em;margin-bottom:12px}
+.sub{color:var(--mut);max-width:560px;margin-bottom:38px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px}
+.card{background:linear-gradient(180deg,var(--bg2),#0F1218);border:1px solid var(--line);border-radius:20px;padding:24px;transition:.25s}
+.card:hover{transform:translateY(-3px);border-color:rgba(141,180,255,.35)}
+.card .ic{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:rgba(141,180,255,.12);color:var(--ac);margin-bottom:16px;font-size:20px}
+.card h3{font-size:17px;margin-bottom:6px}.card p{color:var(--mut);font-size:14.5px}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.plan{border:1px solid var(--line);border-radius:22px;padding:26px;background:var(--bg2);display:flex;flex-direction:column;gap:6px}
+.plan.hot{border-color:rgba(141,180,255,.55);background:linear-gradient(180deg,#18202F,#12151C);position:relative}
+.plan.hot:before{content:"выбор большинства";position:absolute;top:-11px;left:22px;background:var(--ac);color:#0B0D12;font-size:11px;font-weight:700;padding:3px 10px;border-radius:99px;letter-spacing:.03em}
+.plan h3{font-size:15px;color:var(--mut);font-weight:500;text-transform:uppercase;letter-spacing:.12em}
+.price{font-size:38px;font-weight:300}.price small{font-size:14px;color:var(--mut)}
+.plan ul{list-style:none;padding:0;margin:12px 0 18px;display:grid;gap:9px;font-size:14.5px;color:#C9CFDB;flex:1}
+.plan li{padding-left:24px;position:relative}
+.plan li:before{content:"";position:absolute;left:0;top:7px;width:14px;height:8px;border-left:2px solid var(--ok);border-bottom:2px solid var(--ok);transform:rotate(-45deg) scale(.8)}
+.note{color:var(--mut);font-size:13px;margin-top:18px}
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.steps div{counter-increment:s;padding:22px;border:1px solid var(--line);border-radius:18px;background:var(--bg2)}
+.steps div:before{content:counter(s);display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:rgba(141,180,255,.14);color:var(--ac);font-weight:700;margin-bottom:12px}
+.steps b{display:block;margin-bottom:4px}.steps p{color:var(--mut);font-size:14.5px}
+details{border-bottom:1px solid var(--line);padding:18px 0}summary{cursor:pointer;font-weight:600;list-style:none}
+details p{color:var(--mut);margin-top:10px;font-size:15px;max-width:720px}
+.dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.dl .card{display:flex;flex-direction:column;gap:12px}
+footer{border-top:1px solid var(--line);padding:34px 0;color:var(--mut);font-size:13.5px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+@media(max-width:700px){nav .links{display:none}.hero{padding-top:60px}.stats{gap:28px}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="logo" href="#"><i></i>Finity AI</a>
+  <div class="links"><a href="#features">Возможности</a><a href="#plans">Тарифы</a><a href="#start">Как начать</a><a href="#faq">Вопросы</a></div>
+  <a class="btn main" href="https://t.me/Finity_ai_bot">Открыть в Telegram</a>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+  <span class="tag">ПК · Android · веб</span>
+  <h1>Личный ИИ,<br>который <em>отвечает сразу</em></h1>
+  <p class="lead">Finity AI — быстрый ассистент с голосом, решением задач по фото, планами больших дел и 3D-аватаром. Подключается к ПК и телефону.</p>
+  <div class="cta">
+    <a class="btn main" href="https://t.me/Finity_ai_bot">Начать в Telegram</a>
+    <a class="btn ghost" href="#plans">Смотреть тарифы</a>
+  </div>
+  <div class="stats">
+    <div><b>~1,5 с</b><span>до первого слова</span></div>
+    <div><b>2 модели</b><span>отвечают наперегонки</span></div>
+    <div><b>3 платформы</b><span>ПК, телефон, веб</span></div>
+  </div>
+</div></header>
+
+<section id="features"><div class="wrap">
+  <h2>Что умеет Finity</h2>
+  <p class="sub">Не просто чат: ассистент, который берёт на себя рутину и объясняет понятно.</p>
+  <div class="grid">
+    <div class="card"><div class="ic">⚡</div><h3>Быстрые ответы</h3><p>Две модели стартуют одновременно, побеждает быстрейшая. Пока сильная модель думает, быстрая уже показывает суть.</p></div>
+    <div class="card"><div class="ic">📷</div><h3>Задачи по фото</h3><p>Сфотографируй задание — Finity решит и объяснит шаги. Арифметика в ответах проверяется отдельно и исправляется сама.</p></div>
+    <div class="card"><div class="ic">🗂</div><h3>Планы больших дел</h3><p>Доклад, презентация, маршрут: Finity делит задачу на шаги, показывает чек-лист и собирает итог.</p></div>
+    <div class="card"><div class="ic">🎙</div><h3>Голос и аватар</h3><p>Говори вслух и слушай ответ. Рядом живёт 3D-аватар Финити.</p></div>
+    <div class="card"><div class="ic">🎮</div><h3>Полезные карточки</h3><p>Погода, бесплатные раздачи игр с кнопкой «Забрать», копилка с прогрессом — красиво и без лишнего текста.</p></div>
+    <div class="card"><div class="ic">🛡</div><h3>Приватность</h3><p>Твои чаты отделены от других пользователей. Личные файлы и компьютер недоступны другим.</p></div>
+  </div>
+</div></section>
+
+<section id="plans"><div class="wrap">
+  <h2>Начни бесплатно или подключи подписку</h2>
+  <p class="sub">Оплата Telegram Stars прямо в боте — в один клик. Тариф включается сразу.</p>
+  <div class="plans">
+    <div class="plan"><h3>Бесплатно</h3><div class="price">0 <small>⭐</small></div>
+      <ul><li>Оболочка Finity с твоими ключами ИИ</li><li>Локальные модели на своём ПК</li><li>Пробный доступ: 10 вопросов в день</li></ul>
+      <a class="btn ghost" href="https://t.me/Finity_ai_bot">Попробовать</a></div>
+    <div class="plan"><h3>Медиум</h3><div class="price">150 <small>⭐ / мес</small></div>
+      <ul><li>150 быстрых вопросов в день</li><li>3 тяжёлых запроса в день</li><li>Голос, фото, карточки</li></ul>
+      <a class="btn ghost" href="https://t.me/Finity_ai_bot">Выбрать</a></div>
+    <div class="plan hot"><h3>Про</h3><div class="price">400 <small>⭐ / мес</small></div>
+      <ul><li>400 быстрых вопросов в день</li><li>10 тяжёлых запросов в день</li><li>Планировщик и сильная модель</li></ul>
+      <a class="btn main" href="https://t.me/Finity_ai_bot">Выбрать</a></div>
+    <div class="plan"><h3>Ультра</h3><div class="price">800 <small>⭐ / мес</small></div>
+      <ul><li>1000 быстрых вопросов в день</li><li>25 тяжёлых запросов в день</li><li>Самая сильная модель в приоритете</li></ul>
+      <a class="btn ghost" href="https://t.me/Finity_ai_bot">Выбрать</a></div>
+  </div>
+  <p class="note">Тяжёлый запрос — большая задача на сильной модели: план, исследование, сложное фото-задание. Если лимит тяжёлых на сегодня исчерпан, быстрые ответы продолжают работать.</p>
+</div></section>
+
+<section id="start"><div class="wrap">
+  <h2>Как начать</h2>
+  <p class="sub">Три шага, без регистрации и паролей.</p>
+  <div class="steps">
+    <div><b>Открой бота</b><p>Нажми «Начать в Telegram» — вход происходит через твой Telegram.</p></div>
+    <div><b>Выбери тариф</b><p>Начни бесплатно или оплати подписку Stars в боте.</p></div>
+    <div><b>Получи ссылку</b><p>Бот пришлёт ссылку-ключ. Открой её на телефоне или в приложении на ПК.</p></div>
+  </div>
+</div></section>
+
+<section id="download"><div class="wrap">
+  <h2>Приложения</h2>
+  <p class="sub">Ссылки на установку выдаёт бот после входа — так версия всегда актуальна.</p>
+  <div class="dl">
+    <div class="card"><div class="ic">🖥</div><h3>Windows</h3><p>Установщик для ПК. Подключает Finity к твоему компьютеру.</p><a class="btn main" href="https://t.me/Finity_ai_bot">Получить в боте</a></div>
+    <div class="card"><div class="ic">📱</div><h3>Android</h3><p>Приложение для телефона, работает и из браузера.</p><a class="btn main" href="https://t.me/Finity_ai_bot">Получить в боте</a></div>
+  </div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+  <h2>Вопросы</h2>
+  <details><summary>Нужны ли мне свои ключи?</summary><p>На подписке нет: всё работает на нашем сервере. На бесплатном пути ты используешь свои ключи ИИ или локальные модели.</p></details>
+  <details><summary>ИИ может ошибаться?</summary><p>Да. Для важных решений в медицине, праве и финансах проверяй ответы по надёжным источникам. Арифметика в ответах проверяется автоматически.</p></details>
+  <details><summary>Что с моими данными?</summary><p>Чаты хранятся отдельно для каждого пользователя. Текст вопросов передаётся ИИ-провайдерам для получения ответа, поэтому не отправляй пароли и данные карт. Условия принимаются при первом входе.</p></details>
+  <details><summary>Как отменить подписку?</summary><p>Подписка Stars продлевается раз в 30 дней и отключается в настройках Telegram. Возврат Stars не предусмотрен, поэтому сначала попробуй бесплатный доступ.</p></details>
+  <details><summary>Что если лимит закончился?</summary><p>Лимиты обновляются каждый день. Если закончились тяжёлые запросы, быстрые ответы продолжают работать.</p></details>
+</div></section>
+
+<footer><div class="wrap"><span>© Finity AI</span><span>Поддержка и оплата — <a href="https://t.me/Finity_ai_bot" style="color:var(--ac)">@Finity_ai_bot</a></span></div></footer>
+</body>
+</html>
