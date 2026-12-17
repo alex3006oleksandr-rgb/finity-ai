@@ -69,6 +69,10 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 nav .btn{white-space:nowrap}
 @media(max-width:480px){nav .btn{padding:8px 12px;font-size:13px}.beta{margin-left:5px;padding:2px 5px;font-size:9px}}
 .beta{display:inline-block;margin-left:8px;padding:2px 7px;border-radius:999px;font-size:10px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;line-height:1.4;color:#0A0A0C;background:linear-gradient(180deg,#FFFFFF,#BFC3CC);vertical-align:middle}
+.fc{display:flex;gap:34px;align-items:center}.fc img{border-radius:28px;flex:none;box-shadow:0 18px 60px rgba(141,180,255,.18)}
+.fc-list{list-style:none;padding:0;display:grid;gap:9px;color:#C9CFDB;font-size:15px}.fc-list li{padding-left:24px;position:relative}
+.fc-list li:before{content:"";position:absolute;left:0;top:7px;width:14px;height:8px;border-left:2px solid var(--ok);border-bottom:2px solid var(--ok);transform:rotate(-45deg) scale(.9)}
+@media(max-width:700px){.fc{flex-direction:column;text-align:center}.fc-list{text-align:left}}
 </style>
 </head>
 <body>
@@ -123,6 +127,17 @@ nav .btn{white-space:nowrap}
 </div>
 </div></section>
 
+<section id="code"><div class="wrap fc">
+  <img src="media/finity-code.png" alt="Finity Code" width="132" height="132">
+  <div><h2>Finity Code — команда ИИ для твоего проекта</h2>
+  <p class="sub">Просишь игру, сайт, бота или систему для Roblox — и над ней работает целая бригада. Сильная модель
+  (DeepSeek или выбранный тобой Claude) продумывает план. Быстрые модели пишут файлы параллельно. Finity сам запускает
+  и проверяет результат, а ревьюер исправляет ошибки, пока всё не заработает. В ответе честно видно, какая модель что делала.</p>
+  <ul class="fc-list"><li>Готовые проверенные заготовки: движок браузерной игры, основа сайта, сохранения Roblox (ProfileStore)</li>
+  <li>Автопроверка без ИИ: синтаксис, ошибки в браузере, «глаза» смотрят на скриншот</li>
+  <li>Проект тратит в разы меньше токенов: дорогая модель только думает и проверяет, а пишут быстрые</li></ul></div>
+</div></section>
+
 <section id="plans"><div class="wrap">
   <h2>Начни бесплатно или подключи подписку</h2>
   <p class="sub">Оплата Telegram Stars в боте — разовая покупка на 30 дней, без автопродления. После оплаты приходит ключ: активируй его на любом аккаунте Finity.</p>
@@ -131,16 +146,16 @@ nav .btn{white-space:nowrap}
       <ul><li>25 токенов каждый день</li><li>Быстрые модели</li><li>3 картинки в день</li><li>Голос, фото, напоминания</li></ul>
       <a class="btn ghost" href="https://t.me/Finity_ai_bot">Начать бесплатно</a></div>
     <div class="plan"><h3>Медиум</h3><div class="price">150 <small>⭐ / 30 дней</small></div>
-      <ul><li>1 500 токенов на 30 дней</li><li>Модели до Claude Sonnet</li><li>15 картинок в день</li><li>Финити играет с тобой в Minecraft</li></ul>
+      <ul><li>Быстрые модели без токенов — до 150 вопросов в день</li><li>1 000 токенов на сильные модели, до Claude Sonnet</li><li>Finity Code и Мастерская на ПК: код и 3D</li><li>15 картинок в день</li></ul>
       <a class="btn ghost" href="https://t.me/Finity_ai_bot?start=plans">Выбрать</a></div>
     <div class="plan hot"><h3>Про</h3><div class="price">400 <small>⭐ / 30 дней</small></div>
-      <ul><li>4 000 токенов на 30 дней</li><li>Все модели, включая Claude Opus</li><li>40 картинок в день</li><li>Финити играет с тобой в Minecraft</li></ul>
+      <ul><li>Быстрые модели без токенов — до 400 вопросов в день</li><li>2 500 токенов, модели до Claude Opus</li><li>Finity Code и Мастерская на ПК</li><li>40 картинок в день</li></ul>
       <a class="btn main" href="https://t.me/Finity_ai_bot?start=plans">Выбрать</a></div>
     <div class="plan"><h3>Ультра</h3><div class="price">800 <small>⭐ / 30 дней</small></div>
-      <ul><li>8 000 токенов на 30 дней</li><li>Все модели и максимальный запас</li><li>100 картинок в день</li><li>Финити играет с тобой в Minecraft</li></ul>
+      <ul><li>Быстрые модели без токенов — до 1 000 вопросов в день</li><li>5 000 токенов, все модели, включая Claude Fable</li><li>Finity Code и Мастерская на ПК</li><li>100 картинок в день</li></ul>
       <a class="btn ghost" href="https://t.me/Finity_ai_bot?start=plans">Выбрать</a></div>
   </div>
-  <p class="note">Токены тратятся по модели: простой ответ быстрой моделью — 1 токен, Claude Sonnet — около 19, Opus — около 38. На «Старте» токены обновляются каждый день.</p>
+  <p class="note">Токены тратятся только на сильные модели и по их реальной цене: ответ Claude Sonnet — примерно 12–25 токенов, Opus — 24–50. Быстрые модели на платных тарифах токены не тратят. На «Старте» токены обновляются каждый день.</p>
 </div></section>
 
 <section id="start"><div class="wrap">
