@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Finity AI — личный ИИ-ассистент для ПК и телефона</title>
-<meta name="description" content="Finity AI: быстрый личный ассистент с голосом, фото-задачами, планами и аватаром. Начни бесплатно или подключи подписку через Telegram.">
+<meta name="description" content="Finity AI: личный ИИ-ассистент на телефоне, в браузере и на ПК. Начни бесплатно, подключи подписку или подари её другу.">
 <meta name="theme-color" content="#0B0D12">
 <style>
 :root{--bg:#0B0D12;--bg2:#12151C;--line:rgba(255,255,255,.08);--tx:#F2F4F8;--mut:#9AA2B1;--ac:#8DB4FF;--ac2:#B7A1FF;--ok:#6FD3B0}
@@ -62,6 +62,9 @@ details p{color:var(--mut);margin-top:10px;font-size:15px;max-width:720px}
 footer{border-top:1px solid var(--line);padding:34px 0;color:var(--mut);font-size:13.5px}
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 @media(max-width:700px){nav .links{display:none}.hero{padding-top:60px}.stats{gap:28px}}
+.gift{padding:34px 0}.gift-in{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;border:1px solid rgba(232,199,126,.45);border-radius:24px;padding:28px 32px;background:radial-gradient(120% 140% at 0% 0%,rgba(232,199,126,.16),transparent 60%),var(--bg2)}
+.gift h2{margin-bottom:6px}.gift .sub{margin:0;max-width:640px}
+.ic.em{font-size:20px;display:flex;align-items:center;justify-content:center}
 </style>
 </head>
 <body>
@@ -86,6 +89,12 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 </div>
 </div></header>
 
+<section id="gift" class="gift"><div class="wrap gift-in">
+  <div><h2>🎁 Подари Finity на Новый год</h2>
+  <p class="sub">Оплати тариф в подарок — бот пришлёт красивую открытку с ключом. Перешли её другу, и он включит подписку на своём аккаунте.</p></div>
+  <a class="btn main" href="https://t.me/Finity_ai_bot?start=gift">Купить в подарок</a>
+</div></section>
+
 <section id="demo"><div class="wrap">
   <h2>Посмотри за 40 секунд</h2>
   <video controls preload="metadata" poster="media/poster.jpg" playsinline style="width:100%;border-radius:18px;border:1px solid rgba(255,255,255,.09);background:#050506;box-shadow:0 30px 90px rgba(0,0,0,.5)"><source src="media/finity-promo.mp4" type="video/mp4"></video>
@@ -104,27 +113,30 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 <div class="card"><div class="ic"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" > <path d="M12 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/> <path d="M18.4 2.6a2.1 2.1 0 0 1 3 3L12.5 14.5 9 15.5l1-3.5Z"/> </svg> </div><h3>Холст для кода и текстов</h3><p>Открой ответ в холсте, поправь руками или попроси «добавь комментарии» — сохранится в файл.</p></div>
 <div class="card"><div class="ic"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd"><path d="M4.19 9.97 3.88 10.28 3.88 12.08 4.03 12.86 4.50 14.19 5.44 15.75 6.38 16.77 8.02 17.94 9.73 18.64 11.30 18.95 11.30 20.59 11.22 20.67 8.25 20.75 7.94 21.06 7.94 21.61 8.25 21.92 15.59 21.92 15.75 21.84 15.98 21.45 15.98 21.22 15.83 20.91 15.59 20.75 12.70 20.75 12.55 20.59 12.55 18.95 14.11 18.64 15.98 17.86 17.23 17.00 18.09 16.14 19.19 14.58 19.81 13.02 20.05 11.84 20.05 10.36 19.97 10.20 19.66 9.97 19.19 9.97 18.88 10.28 18.80 11.84 18.41 13.33 17.62 14.73 16.38 16.06 15.12 16.92 13.72 17.47 12.39 17.70 11.30 17.70 9.42 17.23 8.33 16.69 6.69 15.28 6.14 14.58 5.52 13.41 5.05 11.61 5.05 10.36 4.73 9.97ZM11.22 2.00 9.89 2.39 8.95 2.94 7.94 3.95 7.39 4.89 7.00 6.30 7.00 11.53 7.16 12.39 7.62 13.41 8.09 14.11 8.72 14.73 9.50 15.28 10.67 15.75 11.45 15.91 12.47 15.91 13.88 15.52 15.05 14.81 15.83 14.03 16.61 12.70 16.84 11.84 16.84 10.44 16.92 10.36 16.84 6.14 16.61 5.20 16.14 4.27 15.75 3.72 14.81 2.86 14.19 2.47 13.09 2.08ZM11.77 3.17 13.02 3.33 14.11 3.88 15.12 4.97 15.52 5.91 15.67 6.77 15.67 10.91 15.44 12.23 15.05 13.02 14.50 13.64 13.80 14.19 12.55 14.66 11.06 14.58 9.89 14.03 8.80 12.94 8.25 11.53 8.25 6.30 8.41 5.67 8.80 4.89 9.66 3.95 10.67 3.41Z"/></svg> </div><h3>Голос и аватар</h3><p>Говори вслух и слушай ответ голосом. Распознавание речи GigaAM — точное и быстрое. Рядом 3D-аватар.</p></div>
 <div class="card"><div class="ic"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd"><path d="M17.46 8.77 17.14 8.45 16.66 8.45 16.42 8.61 10.92 14.19 10.69 14.19 7.98 11.40 7.82 11.32 7.26 11.40 7.02 11.72 7.02 12.12 10.21 15.55 10.45 15.71 10.92 15.78 11.16 15.71 17.38 9.41ZM11.48 2.00 9.73 2.96 8.53 3.43 6.62 3.99 4.15 4.39 3.59 4.63 3.20 4.95 2.72 5.90 2.72 12.92 2.96 14.19 3.67 16.02 4.63 17.46 5.67 18.57 6.78 19.53 8.53 20.65 10.69 21.60 11.72 21.92 12.20 21.92 13.79 21.36 15.55 20.49 16.98 19.53 18.97 17.70 20.01 16.26 20.57 15.15 20.88 14.19 21.12 12.92 21.12 10.92 21.20 10.84 21.12 7.82 21.20 7.26 21.12 7.18 21.12 5.90 20.96 5.43 20.65 4.95 20.25 4.63 19.45 4.31 18.18 4.15 16.10 3.59 14.43 2.96 12.44 2.00ZM11.88 3.12 12.36 3.20 13.87 3.99 16.34 4.87 19.37 5.51 19.85 5.90 20.01 6.30 20.01 12.36 19.61 14.35 18.97 15.71 18.25 16.74 16.98 18.02 16.18 18.65 14.27 19.85 12.20 20.73 11.72 20.73 9.89 20.01 8.53 19.29 7.18 18.33 5.51 16.66 4.79 15.63 4.23 14.43 3.83 12.52 3.83 6.22 3.99 5.90 4.47 5.51 6.14 5.27 8.85 4.55 9.89 4.15Z"/></svg> </div><h3>Приватность</h3><p>Чаты каждого человека отделены. Твой компьютер и файлы недоступны другим. Жалоба — одной кнопкой.</p></div>
+<div class="card"><div class="ic em">👤</div><h3>Профиль везде</h3><p>Тариф, токены, промокод и ключи подписки — в одном месте на телефоне, в браузере и на ПК.</p></div>
+<div class="card"><div class="ic em">🎁</div><h3>Подписка в подарок</h3><p>Купи тариф другу — придёт открытка с одноразовым ключом. Он активирует его на своём аккаунте.</p></div>
+<div class="card"><div class="ic em">⛏️</div><h3>Играет в Minecraft</h3><p>С тарифа «Медиум» Финити заходит в твой мир и играет вместе с тобой.</p></div>
 </div>
 </div></section>
 
 <section id="plans"><div class="wrap">
   <h2>Начни бесплатно или подключи подписку</h2>
-  <p class="sub">Оплата Telegram Stars прямо в боте — в один клик. Тариф включается сразу.</p>
+  <p class="sub">Оплата Telegram Stars в боте — разовая покупка на 30 дней, без автопродления. После оплаты приходит ключ: активируй его на любом аккаунте Finity.</p>
   <div class="plans">
-    <div class="plan"><h3>Бесплатно</h3><div class="price">0 <small>⭐</small></div>
-      <ul><li>Оболочка Finity с твоими ключами ИИ</li><li>Локальные модели на своём ПК</li><li>Пробный доступ: 10 вопросов в день</li><li>3 картинки в день</li></ul>
-      <a class="btn ghost" href="https://t.me/Finity_ai_bot">Попробовать</a></div>
-    <div class="plan"><h3>Медиум</h3><div class="price">150 <small>⭐ / мес</small></div>
-      <ul><li>150 быстрых вопросов в день</li><li>3 тяжёлых запроса в день</li><li>Голос, фото, документы, YouTube</li><li>15 картинок в день</li></ul>
-      <a class="btn ghost" href="https://t.me/Finity_ai_bot">Выбрать</a></div>
-    <div class="plan hot"><h3>Про</h3><div class="price">400 <small>⭐ / мес</small></div>
-      <ul><li>400 быстрых вопросов в день</li><li>10 тяжёлых запросов в день</li><li>Планировщик и сильная модель</li><li>40 картинок в день</li></ul>
-      <a class="btn main" href="https://t.me/Finity_ai_bot">Выбрать</a></div>
-    <div class="plan"><h3>Ультра</h3><div class="price">800 <small>⭐ / мес</small></div>
-      <ul><li>1000 быстрых вопросов в день</li><li>25 тяжёлых запросов в день</li><li>Самая сильная модель в приоритете</li><li>100 картинок в день</li></ul>
-      <a class="btn ghost" href="https://t.me/Finity_ai_bot">Выбрать</a></div>
+    <div class="plan"><h3>Старт</h3><div class="price">0 <small>⭐</small></div>
+      <ul><li>25 токенов каждый день</li><li>Быстрые модели</li><li>3 картинки в день</li><li>Голос, фото, напоминания</li></ul>
+      <a class="btn ghost" href="https://t.me/Finity_ai_bot">Начать бесплатно</a></div>
+    <div class="plan"><h3>Медиум</h3><div class="price">150 <small>⭐ / 30 дней</small></div>
+      <ul><li>1 500 токенов на 30 дней</li><li>Модели до Claude Sonnet</li><li>15 картинок в день</li><li>Финити играет с тобой в Minecraft</li></ul>
+      <a class="btn ghost" href="https://t.me/Finity_ai_bot?start=plans">Выбрать</a></div>
+    <div class="plan hot"><h3>Про</h3><div class="price">400 <small>⭐ / 30 дней</small></div>
+      <ul><li>4 000 токенов на 30 дней</li><li>Все модели, включая Claude Opus</li><li>40 картинок в день</li><li>Финити играет с тобой в Minecraft</li></ul>
+      <a class="btn main" href="https://t.me/Finity_ai_bot?start=plans">Выбрать</a></div>
+    <div class="plan"><h3>Ультра</h3><div class="price">800 <small>⭐ / 30 дней</small></div>
+      <ul><li>8 000 токенов на 30 дней</li><li>Все модели и максимальный запас</li><li>100 картинок в день</li><li>Финити играет с тобой в Minecraft</li></ul>
+      <a class="btn ghost" href="https://t.me/Finity_ai_bot?start=plans">Выбрать</a></div>
   </div>
-  <p class="note">Тяжёлый запрос — большая задача на сильной модели: план, исследование, сложное фото-задание. Если лимит тяжёлых на сегодня исчерпан, быстрые ответы продолжают работать.</p>
+  <p class="note">Токены тратятся по модели: простой ответ быстрой моделью — 1 токен, Claude Sonnet — около 19, Opus — около 38. На «Старте» токены обновляются каждый день.</p>
 </div></section>
 
 <section id="start"><div class="wrap">
@@ -148,10 +160,12 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 
 <section id="faq"><div class="wrap">
   <h2>Вопросы</h2>
-  <details><summary>Нужны ли мне свои ключи?</summary><p>На подписке нет: всё работает на нашем сервере. На бесплатном пути ты используешь свои ключи ИИ или локальные модели.</p></details>
+  <details><summary>Нужны ли мне свои ключи?</summary><p>Нет. Всё работает на нашем сервере — и на бесплатном «Старте», и на подписке. Ключ подписки — это не ключ ИИ, а код, который приходит после оплаты.</p></details>
   <details><summary>ИИ может ошибаться?</summary><p>Да. Для важных решений в медицине, праве и финансах проверяй ответы по надёжным источникам. Арифметика в ответах проверяется автоматически.</p></details>
   <details><summary>Что с моими данными?</summary><p>Чаты хранятся отдельно для каждого пользователя. Текст вопросов передаётся ИИ-провайдерам для получения ответа, поэтому не отправляй пароли и данные карт. Условия принимаются при первом входе.</p></details>
-  <details><summary>Как отменить подписку?</summary><p>Подписка Stars продлевается раз в 30 дней и отключается в настройках Telegram. Возврат Stars не предусмотрен, поэтому сначала попробуй бесплатный доступ.</p></details>
+  <details><summary>Как отменить подписку?</summary><p>Отменять нечего: это разовая покупка на 30 дней без автопродления. Захочешь продлить — купишь ещё раз. Возврат Stars не предусмотрен, поэтому сначала попробуй бесплатный «Старт».</p></details>
+  <details><summary>Что такое ключ подписки?</summary><p>После оплаты бот присылает одноразовый ключ FIN-XXXX-XXXX-XXXX-XXXX. Активируй его на любом аккаунте Finity: в боте командой /key или в приложении — Профиль → «Ввести ключ подписки». Один ключ — одна активация.</p></details>
+  <details><summary>Как подарить подписку?</summary><p>В боте нажми «🎁 Купить в подарок», выбери тариф и оплати. Придёт открытка с ключом — перешли её другу.</p></details>
   <details><summary>Что Finity помнит обо мне?</summary><p>Только полезное для разговора: класс или работу, интересы, как лучше объяснять. Пароли, номера, адреса и здоровье сама не сохраняет. Команда /memory в боте покажет всё, «забудь …» удалит, /memory off выключит.</p></details>
 <details><summary>Что если лимит закончился?</summary><p>Лимиты обновляются каждый день. Если закончились тяжёлые запросы, быстрые ответы продолжают работать.</p></details>
 </div></section>
